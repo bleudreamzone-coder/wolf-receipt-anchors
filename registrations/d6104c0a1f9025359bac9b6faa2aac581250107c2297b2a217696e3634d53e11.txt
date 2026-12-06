@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: d6104c0a1f9025359bac9b6faa2aac581250107c2297b2a217696e3634d53e11
+mechanism: Ledger #16 Presence architecture (Dec 10 tower sitting): bench each of the 4 presence stages in order — talker, thinker, ears, mouth — printing each stage's measured number against the load plan, then run one live presence exchange in the room end to end.
+pass_line: 4 of 4 stages bench and print their true measured number, and 1 of 1 live presence exchanges completes end to end (spoken input to spoken answer) with 0 manual interventions
+n_planned: 4
+scope: in-sample
+window_start: 2026-12-10T00:00:00Z
+family: PIPELINE
+origin_agent: Jude (ledger #16)
