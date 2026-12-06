@@ -1,0 +1,11 @@
+reverse-judas-harness verdict v1
+lesson_id: 7eba298f426d81800db90fe56910e22af744f24604e65707dfab2a278b83fd9b
+tenant: enginetest
+verdict: WORKS
+family: PIPELINE
+n_observed: 3
+grader: engine-test-skeptic
+skeptic_ref: skeptic-pass-enginetest-2026-12-06
+evidence: ENGINE-HARDENING-TEST B clean verdict: window 2026-12-06T13:45-13:50Z closed, n_observed 3 = n_planned 3, family PIPELINE matches, Skeptic ref supplied. The claim graded is only this: the hardened verdict door behaves as specified.
+ts_utc: 2026-12-06T13:51:59Z
+registration_anchor: https://github.com/bleudreamzone-coder/wolf-receipt-anchors/commit/dbf045fc5489b52aebe5ed8d7b12359451136e8d
