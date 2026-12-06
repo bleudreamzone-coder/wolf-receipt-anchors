@@ -1,0 +1,11 @@
+reverse-judas-harness registration v1
+lesson_id: 2badf8ebdf2c9737f54b6a1be08b3a40191774f9dffa44c62f774477095ec577
+mechanism: ENGINE-HARDENING-TEST A — dummy lesson, no estate claim. Exists to prove refusal (d): a WORKS verdict attempted while the window is still open must be refused.
+pass_line: test only: verdict before window_end is refused
+n_planned: 2
+scope: in-sample
+window_start: 2026-12-07T00:00:00Z
+window_end: 2026-12-09T00:00:00Z
+family: PIPELINE
+tenant: enginetest
+origin_agent: engine-test-builder
