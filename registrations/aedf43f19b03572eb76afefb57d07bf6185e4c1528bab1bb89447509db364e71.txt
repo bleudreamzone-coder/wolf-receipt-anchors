@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: aedf43f19b03572eb76afefb57d07bf6185e4c1528bab1bb89447509db364e71
+mechanism: Ledger #15 Cities events-first (cities.bleu.live, SPEC-E done-test): render two constructed cases — case A, a business with exactly one future event; case B, a business with no future events — and read each business card as served.
+pass_line: 2 of 2 cases render true: case A card shows the event AND its going-count; case B card shows the listing unchanged; empty event boxes rendered = 0 across both cases
+n_planned: 2
+scope: in-sample
+window_start: 2027-01-10T00:00:00Z
+family: PIPELINE
+origin_agent: Jude (Meta IRL distill; ledger #15)
