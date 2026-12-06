@@ -1,0 +1,17 @@
+# Wolf paper desk — daily receipt root
+
+date: 2026-12-05
+day_basis: America/Chicago calendar date of each receipt's UTC timestamp
+ledger: ledger.jsonl
+receipts_counted: 5
+algorithm: Merkle tree, SHA-256. Leaf = SHA-256 of the receipt's exact ledger line (UTF-8, no trailing newline). Internal node = SHA-256(left || right); an odd node is paired with itself. A single-leaf day's root is the leaf hash; an empty day's root is 'none'.
+merkle_root: c1ac8a181e489971d8ca1e1b1b6fd5ea54820b302decde47bc3b3c89b21a325d
+computed_at: 2026-12-06T02:31:39Z
+engine: wolf-paper-desk/1.1
+
+leaves (ledger order):
+1. 2026-12-06T00:37:56Z · INIT · a70b27f6b910b7050502bbd82d9a82963f2a1edb991ee648b7b554de30e9b8ae
+2. 2026-12-06T00:37:56Z · CHECK · 74cf9c5625903fb8cc343e4e9e98953adc922cbeceb854bb707e28a339011f5c
+3. 2026-12-06T01:24:10Z · CHECK · cb5e3dd2ea51a8ebbb2008eaba9654501c2033bf91d85eaa845f8b7bf85861ad
+4. 2026-12-06T02:24:09Z · CHECK · 4d83fdd8e863609e53277fad91c927b81ef894aada43ad68ea972aaa08d83a72
+5. 2026-12-06T02:24:22Z · TREND · 99bfa71c66b51a5d35b956066cdb102d7729371836d499c214088534135be992
