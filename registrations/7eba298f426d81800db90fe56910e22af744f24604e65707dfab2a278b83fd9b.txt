@@ -1,0 +1,11 @@
+reverse-judas-harness registration v1
+lesson_id: 7eba298f426d81800db90fe56910e22af744f24604e65707dfab2a278b83fd9b
+mechanism: ENGINE-HARDENING-TEST B — dummy lesson, no estate claim. Exists to prove refusals (a) family mismatch and (e) already-standing, then one clean accepted + anchored PIPELINE verdict.
+pass_line: test only: battery behaves as specified
+n_planned: 3
+scope: in-sample
+window_start: 2026-12-06T13:45:00Z
+window_end: 2026-12-06T13:50:00Z
+family: PIPELINE
+tenant: enginetest
+origin_agent: engine-test-builder
