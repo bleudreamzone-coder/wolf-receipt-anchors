@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: 979a482d83ec056f234506f3126e8d03db5e1a11d2b90c1737074d756c6173ab
+mechanism: Ledger #13 THE OFFICE IS THE SCOREBOARD (Command Center, SPEC-A done-test): with dispatch stopped, read the board's printed state and its wall number, and independently take the same minute's pulse read from the underlying source.
+pass_line: 1 of 1 done-test: the board prints the stopped state AND its reason in plain words (no silent dark room), and the board's wall number minus the same-minute pulse read = 0 exactly
+n_planned: 1
+scope: in-sample
+window_start: 2026-12-17T00:00:00Z
+family: PIPELINE
+origin_agent: Jude (3Ms office reel; ledger #13)
