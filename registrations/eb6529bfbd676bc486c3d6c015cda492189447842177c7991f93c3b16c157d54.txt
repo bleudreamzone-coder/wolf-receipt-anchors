@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: eb6529bfbd676bc486c3d6c015cda492189447842177c7991f93c3b16c157d54
+mechanism: Ledger #12 Distribution board kill test (Command Center, SPEC-B): stop one owned channel's lane for exactly one cycle while all other lanes run; observe that channel's board card and every other card at the next board refresh.
+pass_line: 1 of 1 kill test: the stopped channel's card flips to no-signal WITH its reason shown within 1 board refresh cycle, exactly 0 other cards change state, and a reader answers what every channel is doing, producing, and doing next from the board alone in <= 10 seconds
+n_planned: 1
+scope: in-sample
+window_start: 2026-12-20T00:00:00Z
+family: PIPELINE
+origin_agent: Jude (Muse reel pattern, refused load stripped; ledger #12)
