@@ -3,10 +3,10 @@
 date: 2026-12-05
 day_basis: America/Chicago calendar date of each receipt's UTC timestamp
 ledger: ledger.jsonl
-receipts_counted: 5
+receipts_counted: 11
 algorithm: Merkle tree, SHA-256. Leaf = SHA-256 of the receipt's exact ledger line (UTF-8, no trailing newline). Internal node = SHA-256(left || right); an odd node is paired with itself. A single-leaf day's root is the leaf hash; an empty day's root is 'none'.
-merkle_root: c1ac8a181e489971d8ca1e1b1b6fd5ea54820b302decde47bc3b3c89b21a325d
-computed_at: 2026-12-06T02:31:39Z
+merkle_root: f2b3e4720cda8b9aa8d0130df58b8b1bab5a6797da35104a28c941b237648762
+computed_at: 2026-12-06T13:55:28Z
 engine: wolf-paper-desk/1.1
 
 leaves (ledger order):
@@ -15,3 +15,9 @@ leaves (ledger order):
 3. 2026-12-06T01:24:10Z · CHECK · cb5e3dd2ea51a8ebbb2008eaba9654501c2033bf91d85eaa845f8b7bf85861ad
 4. 2026-12-06T02:24:09Z · CHECK · 4d83fdd8e863609e53277fad91c927b81ef894aada43ad68ea972aaa08d83a72
 5. 2026-12-06T02:24:22Z · TREND · 99bfa71c66b51a5d35b956066cdb102d7729371836d499c214088534135be992
+6. 2026-12-06T03:24:08Z · CHECK · 59bf933ad244f6e55254ed6994cfe1659eee799d98688c9f7935138e0aaf71ee
+7. 2026-12-06T03:24:24Z · TREND · 665bd81beb9b716a66327597a08584ae487e5d0b315c501df1a265063802eed9
+8. 2026-12-06T04:24:10Z · CHECK · 8b8e1f9625f7007a17b219c7e0cb1746fb859cc2cc9049d471ab8c2ff84c1535
+9. 2026-12-06T04:24:39Z · TREND · 4e3750a257dd852b768898bf6a3dc143febd29fe0f324ab51c1eb129963cd602
+10. 2026-12-06T05:24:08Z · CHECK · f5ab25691b1dc0611fa7d0d59440308076d61c0ce69005eb4e7df4f9060aaf78
+11. 2026-12-06T05:24:36Z · TREND · 0e1ddb55ee18f997c83f805cd305be9949190218026b71d5316314e96493b917
