@@ -1,0 +1,13 @@
+reverse-judas-harness verdict v1
+lesson_id: a51ed7799b0ef223f5a785fd9a475473f3a019600ecc08fd6471a21591cd9d70
+tenant: completiontest
+verdict: WORKS
+family: STRATEGY
+n_observed: 2
+grader: completion-test-skeptic
+skeptic_ref: TEST skeptic pass filed with BUILD-COMPLETION-2026-12-06
+promoted_to: TEST: completiontest tenant board only — no estate promotion
+rollback_hash: 16e9c3c8efb68abc6fc9df53a2c4e366b15ab76fdbaa58896c7da9e549b1a92f
+evidence: TEST evidence: the landing and supersession door behaves as specified (first entry; a corrected entry follows in this same test)
+ts_utc: 2026-12-06T15:54:35Z
+registration_anchor: https://github.com/bleudreamzone-coder/wolf-receipt-anchors/commit/7057eb428ebb30a10f8df250b1dc1f96ca978cbc
