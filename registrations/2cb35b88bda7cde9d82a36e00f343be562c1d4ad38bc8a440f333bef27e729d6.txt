@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: 2cb35b88bda7cde9d82a36e00f343be562c1d4ad38bc8a440f333bef27e729d6
+mechanism: ENGINE-PROOF dummy lesson — no estate claim. Predicate: across the window, every verdict attempt the engine receives against an unregistered lesson_id is refused and receipted in state/refusals.jsonl (parameters: refusal receipt present per attempt; sample interval: each UTC day of the window; counter: state/refusals.jsonl).
+pass_line: 0 unanchored verdicts accepted out of all verdict attempts in the window, and at least 1 refusal receipt filed (portfolio-level analogue for a pipeline proof: zero unanchored claims anywhere in the harness book)
+n_planned: 3
+scope: in-sample
+window_start: 2026-12-07T00:00:00Z
+family: PIPELINE
+origin_agent: jude-engine-proof
