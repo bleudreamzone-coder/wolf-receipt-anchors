@@ -1,0 +1,14 @@
+reverse-judas-harness registration v1
+lesson_id: ded963ea000a07d1e1779bc4f45cf74b97a647f333cd1d21a0100b0fe0c4aff1
+mechanism: TEST completion-build probe: a live-scope WORKS counts on the proven-live line, never as proven-OOS (B4; engine self-test)
+pass_line: board proven-live rises by one; proven-OOS does not move
+n_planned: 1
+scope: live
+window_start: 2026-12-06T16:10:00Z
+window_end: 2026-12-06T16:16:00Z
+family: PIPELINE
+power_mde: 0.5
+customer: TEST: the harness operator reading the board
+outside_result: TEST: live proof is labelled live on the board, never blended into OOS
+tenant: completiontest
+origin_agent: completion-test-builder
