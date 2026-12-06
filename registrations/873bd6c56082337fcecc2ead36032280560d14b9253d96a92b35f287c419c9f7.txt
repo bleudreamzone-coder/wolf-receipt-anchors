@@ -1,0 +1,11 @@
+reverse-judas-harness registration v1
+lesson_id: 873bd6c56082337fcecc2ead36032280560d14b9253d96a92b35f287c419c9f7
+mechanism: ENGINE-HARDENING-TEST C — dummy lesson, no estate claim. Exists to prove refusals (b) STRATEGY verdict without a Skeptic pass reference and (c) WORKS with n_observed below n_planned.
+pass_line: test only: battery behaves as specified
+n_planned: 5
+scope: in-sample
+window_start: 2026-12-06T14:10:00Z
+window_end: 2026-12-06T14:15:00Z
+family: STRATEGY
+tenant: enginetest
+origin_agent: engine-test-builder
