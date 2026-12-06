@@ -1,0 +1,14 @@
+reverse-judas-harness registration v1
+lesson_id: b0fe69150f46f274ef33cdae6fb203048ddb7ca6f42bb657d400e89f1fe6537b
+mechanism: TEST completion-build probe: in-sample WORKS counts as proven, never as proven-OOS (engine self-test)
+pass_line: board proven (in-sample) rises by one; proven-OOS does not move
+n_planned: 1
+scope: in-sample
+window_start: 2026-12-06T16:10:00Z
+window_end: 2026-12-06T16:16:00Z
+family: PIPELINE
+power_mde: 0.5
+customer: TEST: the harness operator reading the board
+outside_result: TEST: in-sample proof is labelled in-sample on the board
+tenant: completiontest
+origin_agent: completion-test-builder
