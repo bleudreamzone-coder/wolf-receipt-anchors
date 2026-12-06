@@ -1,0 +1,11 @@
+reverse-judas-harness registration v1
+lesson_id: b8bfaf158398b38fd43cbe004455b7342069cbb31c4846a1835a9e80a56eb84e
+mechanism: ENGINE-HARDENING-TEST R (resume-anchor fixture) — dummy lesson, no estate claim. Simulates a registration whose anchor flow was interrupted before either leg landed.
+pass_line: test only: resume-anchor completes the anchor without re-registering
+n_planned: 2
+scope: in-sample
+window_start: 2026-12-08T00:00:00Z
+window_end: 2026-12-10T00:00:00Z
+family: PIPELINE
+tenant: enginetest
+origin_agent: engine-test-builder
