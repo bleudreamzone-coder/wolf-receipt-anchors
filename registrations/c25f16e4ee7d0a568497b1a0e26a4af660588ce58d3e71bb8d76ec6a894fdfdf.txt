@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: c25f16e4ee7d0a568497b1a0e26a4af660588ce58d3e71bb8d76ec6a894fdfdf
+mechanism: Ledger #10 Baseline Rule: at each weekly grade (engine.py baseline), the live paper book total return net of costs is compared against two frozen shadows over the same window: buy-and-hold BTC and the frozen trend rule standalone (tsmom-trend-btc-long-flat v1).
+pass_line: Over the 4-week window the book net return strictly exceeds BOTH shadows: book minus buy-and-hold > 0.00 percentage points AND book minus trend-shadow > 0.00 percentage points, trial count disclosed beside the result
+n_planned: 4
+scope: OOS
+window_start: 2026-12-13T00:00:00Z
+family: STRATEGY
+origin_agent: Jude (from DeepSeek critique; ledger #10)
