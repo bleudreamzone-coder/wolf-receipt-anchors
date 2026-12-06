@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: 5e3cc2d0bf3b00769deee495865691d96958977e9a8021f2e5a196ab9e224fa6
+mechanism: Ledger #14 Eval Loop Standard: the first covered lane (companion re-run pack) runs a full scored loop under the standard — rubric written before the run, every attempt kept and scored in order, final score the highest attempt or the exception written beside it.
+pass_line: 1 of 1 lanes completes the full loop: rubric timestamped before attempt 1, 100% of attempts present and scored in order, final score = max attempt score OR a written exception beside it, and an audit pick of any shipped piece in the lane shows rubric + attempts + scores readable in order
+n_planned: 1
+scope: in-sample
+window_start: 2026-12-19T00:00:00Z
+family: PIPELINE
+origin_agent: Jude (Garry Tan / TBPN distill; ledger #14)
