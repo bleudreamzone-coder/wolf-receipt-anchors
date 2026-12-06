@@ -1,0 +1,9 @@
+reverse-judas-harness registration v1
+lesson_id: bf7ef1d66e416ee47451d8437e80f168be9d68f9f980f8484f71fc24526ddfa9
+mechanism: Ledger #11 Frozen trend rule: tsmom-trend-btc-long-flat v1 (TREND-RULE.md, frozen) — LONG iff every active trailing-return horizon (7d, 30d, 90d) is > 0, else FLAT; 40% annual vol target, 10% equity cap, 2N stop; the rule's shadow portfolio is marked daily against buy-and-hold BTC over the window.
+pass_line: Conditional crash-insurance test over 28 daily marks: IF buy-and-hold max drawdown in the window >= 10%, PASS iff shadow max drawdown <= 0.50 x buy-and-hold max drawdown; a bull-window return shortfall vs buy-and-hold is the expected cost, not a failure; IF no falling window occurs (buy-and-hold max drawdown < 10%), the verdict is INCONCLUSIVE and the window extends
+n_planned: 28
+scope: OOS
+window_start: 2026-12-13T00:00:00Z
+family: STRATEGY
+origin_agent: Jude (deep reach; ledger #11)
