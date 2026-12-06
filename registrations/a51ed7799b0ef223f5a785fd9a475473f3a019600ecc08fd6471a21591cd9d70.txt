@@ -1,0 +1,15 @@
+reverse-judas-harness registration v1
+lesson_id: a51ed7799b0ef223f5a785fd9a475473f3a019600ecc08fd6471a21591cd9d70
+mechanism: TEST completion-build probe: verdict landing and supersession chain (engine self-test, no estate claim)
+pass_line: corrected verdict supersedes cleanly, chain visible, board counts the standing verdict once
+n_planned: 2
+scope: OOS
+window_start: 2026-12-06T15:48:00Z
+window_end: 2026-12-06T15:54:00Z
+family: STRATEGY
+power_mde: 0.8
+customer: TEST: the harness operator, who must be able to correct a verdict without erasing it
+outside_result: TEST: a corrected verdict replaces a standing one with the chain on the record
+margin_pp: 2.5
+tenant: completiontest
+origin_agent: completion-test-builder
